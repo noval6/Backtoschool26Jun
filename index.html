@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Riset Produk Back-to-School Pria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#0f0f12;--bg2:#16161b;--card:#1c1c22;--card2:#232329;--ink:#f2f0ec;--muted:#9a958c;--line:#2c2c34;--warm:#f5a623;--warm2:#ff7849;--good:#4ade80;--neg:#f87171;--star:#fbbf24;--cyan:#5fd3c5}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:780px;margin:0 auto;padding:18px 16px 70px}
+  header.top{background:radial-gradient(120% 140% at 0% 0%,#1c2630 0%,#16161b 55%);border:1px solid var(--line);border-radius:22px;padding:30px 24px;margin-bottom:16px}
+  .kicker{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--cyan);font-weight:700}
+  header.top h1{font-size:27px;line-height:1.22;margin:12px 0 8px;font-weight:800}
+  header.top h1 .em{color:var(--warm)}
+  header.top p{color:var(--muted);font-size:14.5px}
+  .acct{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:linear-gradient(90deg,var(--warm),var(--warm2));color:#1a1208;padding:9px 18px;border-radius:999px;font-weight:700;font-size:13.5px}
+  .meta{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 8px}
+  .chip{background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:9px 13px;font-size:12.5px;color:var(--muted)}
+  .chip b{color:var(--ink)}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:14px 2px 22px}
+  .legend span{display:inline-flex;align-items:center;gap:7px}
+  .dot{width:9px;height:9px;border-radius:50%}
+  .crit{background:linear-gradient(180deg,#16242b,#1c1c22 60%);border:1px solid #29404a;border-radius:16px;padding:16px 18px;margin-bottom:16px}
+  .crit h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:9px}
+  .crit ul{list-style:none;display:grid;gap:7px}
+  .crit li{font-size:13px;color:#d6d2c9;padding-left:20px;position:relative}
+  .crit li:before{content:"✓";position:absolute;left:0;color:var(--good);font-weight:800}
+  .season{background:#241d12;border:1px solid #5a4520;border-radius:14px;padding:15px 17px;font-size:13px;color:#e8c98a;margin-bottom:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:16px}
+  .card.top1{border-color:#2f5a3f;background:linear-gradient(180deg,#16241a,#1c1c22 50%)}
+  .chead{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px}
+  .rk{flex:none;width:46px;height:46px;border-radius:13px;background:var(--card2);border:1px solid var(--line);color:var(--cyan);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px}
+  .card.top1 .rk{background:linear-gradient(135deg,var(--good),#22c55e);color:#0a1a0e;border:none}
+  .ctitle{flex:1;min-width:0}
+  .ctitle h2{font-size:18px;font-weight:750;line-height:1.32}
+  .tags{margin-top:7px;display:flex;gap:7px;flex-wrap:wrap}
+  .tag{font-size:10.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:#262630;color:var(--muted);border:1px solid var(--line)}
+  .tag.cat{background:#13252b;color:var(--cyan);border-color:#27483f}
+  .tag.win{background:#13301f;color:var(--good);border-color:#2f5a3f}
+  .tag.watch{background:#301a13;color:var(--warm2);border-color:#5a3520}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:4px 0 18px}
+  .stat{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 11px}
+  .stat.hl{background:#13241d;border-color:#2f5a3f}
+  .stat .l{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+  .stat .v{font-size:15px;font-weight:750;margin-top:3px;color:var(--ink)}
+  .stat .v.pos{color:var(--good)}
+  .stat .v.neg{color:var(--neg)}
+  .stat .v.conc{color:var(--good)}
+  .block{margin-top:13px;padding-top:13px;border-top:1px solid var(--line)}
+  .block:first-of-type{border-top:none;padding-top:0}
+  .block .lab{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--warm);margin-bottom:5px}
+  .block.kw .lab{color:var(--cyan)}
+  .block.usp .lab{color:#f7c873}
+  .block p{font-size:14px;color:#d6d2c9}
+  .links{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+  .btn{flex:1 1 0;min-width:150px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;padding:13px 16px;border-radius:13px;font-weight:700;font-size:13.5px;text-align:center}
+  .btn.shop{background:linear-gradient(90deg,var(--warm),var(--warm2));color:#1a1208}
+  .btn.kalo{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .btn:active{opacity:.8}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:16px}
+  table.cmp{width:100%;border-collapse:collapse;background:var(--card);font-size:12.5px;min-width:660px}
+  table.cmp th,table.cmp td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+  table.cmp th{background:var(--bg2);font-weight:700;font-size:11px;text-transform:uppercase;color:var(--muted)}
+  table.cmp tr:last-child td{border-bottom:none}
+  table.cmp td.pos{color:var(--good);font-weight:650}
+  table.cmp td.neg{color:var(--neg);font-weight:650}
+  .sect-h{font-size:18px;font-weight:800;margin:32px 0 12px}
+  .note{background:#241d12;border:1px solid #5a4520;border-radius:14px;padding:15px 17px;font-size:13px;color:#e8c98a;margin-top:16px}
+  .note.cy{background:#11231f;border-color:#27483f;color:#aee5da}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:34px;line-height:1.8}
+  @media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}header.top h1{font-size:22px}.wrap{padding:14px 12px 56px}.btn{flex:1 1 100%}.ctitle h2{font-size:16.5px}}
+  </style></head><body><div class="wrap">
+
+  <header class="top">
+    <div class="kicker">Riset Produk · Spesial Back-to-School 🎒</div>
+    <h1>Produk Fashion Pria <span class="em">Back-to-School</span> 🎒👟</h1>
+    <p>Riset Kalodata khusus kebutuhan <b>anak sekolah & mahasiswa cowok</b> jelang tahun ajaran baru — sepatu sekolah, sneakers, tas selempang & dompet. Semua disaring sama kayak biasa: trending, growth wajar, dan <b>konsentrasi top-3 kreator &lt;40%</b> biar panggungnya masih lebar buat lo.</p>
+    <div class="acct">🎯 Riset Niche Fashion Pria</div>
+  </header>
+
+  <div class="meta">
+    <div class="chip">📅 Data trending: <b>18–24 Juni 2026 (7 hari)</b></div>
+    <div class="chip">🧮 Konsentrasi: <b>30 hari (26 Mei–24 Jun)</b></div>
+    <div class="chip">🗂️ <b>Sepatu Pria + Tas Pria</b></div>
+    <div class="chip">📊 Sumber: <b>Kalodata · TikTok Shop ID</b></div>
+  </div>
+
+  <div class="season">⏰ <b>Timing-nya pas banget.</b> Tahun ajaran baru 2026/2027 di Indonesia mulai sekitar <b>pertengahan Juli</b>. Artinya sekarang (akhir Juni) = window buat <b>nyetok konten & nyari produk</b> sebelum demand meledak. Beberapa produk growth-nya masih landai karena puncaknya belum mulai — justru ini saat masuk duluan.</div>
+
+  <div class="crit">
+    <h3>🎯 Filter yang dipakai</h3>
+    <ul>
+      <li><b>Konsentrasi top-3 kreator &lt;40%</b> (30 hari) — GMV nyebar, bukan dikuasai 3 creator gede</li>
+      <li><b>Relevan anak sekolah/mahasiswa cowok</b> — sepatu sekolah, sneakers, tas selempang, dompet</li>
+      <li><b>Growth wajar</b> (buang &gt;999%) &amp; <b>ada komisi affiliate</b></li>
+      <li>Diurut: produk theme-relevant + growth positif dulu, lalu volume tinggi</li>
+    </ul>
+  </div>
+
+  <div class="legend">
+    <span><span class="dot" style="background:#4ade80"></span> Growth positif / theme kuat</span>
+    <span><span class="dot" style="background:#f87171"></span> Growth melandai — pantau (musim belum puncak)</span>
+  </div>
+
+  <!-- 1 -->
+  <div class="card top1">
+    <div class="chead">
+      <div class="rk">1</div>
+      <div class="ctitle">
+        <h2>ERAZIO Prodigy — Sepatu Sekolah Perekat (Velcro)</h2>
+        <div class="tags"><span class="tag cat">👟 Sepatu Sekolah</span><span class="tag win">🔥 Growth +21,5%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp176,38 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">1.783</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+21,5%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp99 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">10%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">35,4%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Pick paling pas buat momen back-to-school: sepatu sekolah perekat (velcro), <b>growth positif +21,5%</b> jelang tahun ajaran baru, konsentrasi 35,4% & komisi 10%. Target ortu + anak SD-SMP yang nyari sepatu praktis. Demand bakal terus naik sampai Juli.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Sepatu sekolah anti ribet tali" — demo perekat & anak pakai sendiri. Hook: "Sepatu sekolah yang anak bisa pakai sendiri tanpa iket tali."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Model perekat velcro praktis, hitam polos lolos aturan sekolah, harga 99rb-an.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1733520228664509815" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1733520228664509815&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22900616%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">2</div>
+      <div class="ctitle">
+        <h2>Gueva Sepatu Sekolah Hitam Polos (SD–Kuliah)</h2>
+        <div class="tags"><span class="tag cat">👟 Sepatu Sekolah</span><span class="tag win">Volume Leader</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp223,30 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">2.516</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v neg">-9,0%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp89 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">7%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">39,3%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Volume leader sepatu sekolah — <b>2.516 terjual</b>, serbaguna dari SD sampai kuliah. Hitam polos full = lolos aturan sekolah + bisa buat olahraga/jogging. 306 kreator, video-driven (Rp190 JT dari video). Growth -9% sekarang tapi bakal rebound jelang masuk sekolah.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"1 sepatu buat sekolah + olahraga", demo full black. Hook: "Sepatu sekolah hitam polos yang awet dipakai tiap hari."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Full black lolos aturan sekolah, multifungsi running/jogging, harga 89rb.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1729574949022435288" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1729574949022435288&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22900616%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">3</div>
+      <div class="ctitle">
+        <h2>Hefand Handbag Aero — Tas Pria Minimalis</h2>
+        <div class="tags"><span class="tag cat">🎒 Tas Pria</span><span class="tag win">Komisi 15% · Konsentrasi terendah</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp173,83 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">1.308</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+12,8%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp133 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">15%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">25,8%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Combo terbaik: <b>komisi 15% (tertinggi)</b> + konsentrasi <b>paling rendah 25,8%</b> (390 kreator) = margin gede & panggung paling lebar. Growth positif +12,8%. Tas pria minimalis buat kuliah/kerja.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Tas kuliah cowok minimalis" styling daily. Hook: "Tas cowok yang bikin keliatan rapi ke kampus."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Desain paperbag minimalis, komisi 15%, distribusi kreator paling merata di list.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1729701025041188561" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1729701025041188561&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22902536%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">4</div>
+      <div class="ctitle">
+        <h2>Breca Handbag Alter — Tas Selempang Waterproof</h2>
+        <div class="tags"><span class="tag cat">🎒 Tas Selempang</span><span class="tag win">🔥 Growth +15,8%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp174,07 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">2.026</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+15,8%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp86 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">9%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">39,7%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Growth positif +15,8%, tas selempang <b>waterproof</b> — pas buat mahasiswa bawa gadget/barang naik motor. 2.026 terjual, 295 kreator, video-driven.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Tas selempang anti hujan", demo tuang air. Hook: "Tas selempang anti hujan buat anak motoran ke kampus."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Bahan waterproof, model selempang compact, harga 86rb.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1730819839042684352" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1730819839042684352&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22902536%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">5</div>
+      <div class="ctitle">
+        <h2>PUSHOP Tas Selempang Corduroy ASTER (Slingbag)</h2>
+        <div class="tags"><span class="tag cat">🎒 Slingbag</span><span class="tag win">Volume Raja · 5.700 terjual</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp182,08 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">5.700</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v neg">-52,2%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp32 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">5%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">38,5%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>VOLUME RAJA — <b>5.700 terjual</b> dengan harga impulse <b>Rp32rb</b> & 621 kreator (terbanyak), video-driven (Rp167 JT). Growth -52% (abis lonjakan) & komisi cuma 5%, jadi pantau — tapi konversinya paling gampang buat main volume affiliate.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Slingbag corduroy aesthetic 30 ribuan", OOTD casual. Hook: "Slingbag corduroy 30 ribuan yang dipake anak skena."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Corduroy aesthetic unisex, super murah Rp32rb — impulse buy, gampang viral.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1730562046504765346" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1730562046504765346&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22902536%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">6</div>
+      <div class="ctitle">
+        <h2>BOSTANTEN Dompet Pria Lipat Kulit PU</h2>
+        <div class="tags"><span class="tag cat">👛 Dompet</span><span class="tag win">Konsentrasi 27,2%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp155,14 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">1.930</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v neg">-17,0%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp80 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">10%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">27,2%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Dompet kulit PU dengan konsentrasi rendah <b>27,2%</b> (238 kreator), komisi 10%, rating 4.9. Evergreen & gift-able, cocok buat mahasiswa — repeat demand stabil.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Dompet cowok minimalis muat banyak kartu", unboxing close-up. Hook: "Dompet kulit yang keliatan mahal padahal 80rban."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Kulit PU premium look, slim tapi muat banyak kartu, harga 80rb.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1729992326468504160" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1729992326468504160&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22902536%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">7</div>
+      <div class="ctitle">
+        <h2>BOSTANTEN Dompet Lipat Pria Kulit PU (Varian)</h2>
+        <div class="tags"><span class="tag cat">👛 Dompet</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp156,99 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">1.811</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v neg">-20,6%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp87 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">10%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">39,3%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Varian dompet BOSTANTEN lain — 1.811 terjual, komisi 10%, konsentrasi 39,3%. Opsi tambahan buat konten <b>"rekomendasi dompet cowok under 100rb"</b> bareng pick #6 (bisa jadi 1 video listicle).</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Gabung jadi konten "3 dompet cowok under 100rb". Hook: "Dompet cowok murah tapi nggak murahan."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Desain klasik, banyak slot kartu, value buat anak sekolah/mahasiswa.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1729992329694841440" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1729992329694841440&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22902536%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">8</div>
+      <div class="ctitle">
+        <h2>Sepatu Running Sneakers (Sale Cuci Gudang)</h2>
+        <div class="tags"><span class="tag cat">👟 Sneakers</span><span class="tag watch">📉 Momentum Sale</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp131,69 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">751</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v neg">-29,0%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp175 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">8%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">31,3%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Sneakers olahraga harga sale, konsentrasi 31,3% (271 kreator). Buat mahasiswa yang butuh sneakers daily + olahraga. Growth -29% karena momentum cuci gudang — angle "diskon" malah jualan.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Sneakers murah buat kuliah & olahraga". Hook: "Sneakers running yang harganya lagi cuci gudang."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Sneakers ringan multifungsi, harga lagi diskon — value buat daily wear.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1734226387156698937" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1734226387156698937&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22900616%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 9 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">9</div>
+      <div class="ctitle">
+        <h2>RAINGEL Sepatu Lokal FORT (Pink Gum / Maroon)</h2>
+        <div class="tags"><span class="tag cat">👟 Sneakers Lokal</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp175,73 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">696</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v neg">-23,0%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp252 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">9%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">33,3%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Brand sepatu lokal, konsentrasi 33,3% (204 kreator), rating bagus. Ada colorway Pink Gum & Maroon. AOV tinggi (Rp252k) buat mahasiswa yang nyari sneakers lokal statement — angle "support lokal".</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Sneakers lokal underrated", showcase colorway. Hook: "Sepatu lokal yang kualitasnya nggak kalah brand luar."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Brand lokal, colorway unik (Pink Gum/Maroon), build quality oke — statement piece.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1732222015339661211" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1732222015339661211&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-06-18%22%2C%222026-06-24%22%5D&cateValue=%5B%5B%22900616%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <h2 class="sect-h">📋 Tabel Perbandingan</h2>
+  <div class="tablewrap"><table class="cmp"><thead><tr><th>#</th><th>Produk</th><th>Tipe</th><th>Pendapatan</th><th>Penjualan</th><th>Growth</th><th>Harga</th><th>Komisi</th><th>Konsentrasi</th></tr></thead><tbody>
+    <tr><td><b>1</b></td><td>ERAZIO Prodigy Sepatu Sekolah Velcro</td><td>Sepatu Sekolah</td><td>Rp176,38 JT</td><td>1.783</td><td class="pos">+21,5%</td><td>~Rp99 RB</td><td>10%</td><td class="pos">35,4%</td></tr>
+    <tr><td><b>2</b></td><td>Gueva Sepatu Sekolah Hitam Polos</td><td>Sepatu Sekolah</td><td>Rp223,30 JT</td><td>2.516</td><td class="neg">-9,0%</td><td>~Rp89 RB</td><td>7%</td><td class="pos">39,3%</td></tr>
+    <tr><td><b>3</b></td><td>Hefand Handbag Aero Tas Pria</td><td>Tas Pria</td><td>Rp173,83 JT</td><td>1.308</td><td class="pos">+12,8%</td><td>~Rp133 RB</td><td>15%</td><td class="pos">25,8%</td></tr>
+    <tr><td><b>4</b></td><td>Breca Tas Selempang Waterproof</td><td>Tas Selempang</td><td>Rp174,07 JT</td><td>2.026</td><td class="pos">+15,8%</td><td>~Rp86 RB</td><td>9%</td><td class="pos">39,7%</td></tr>
+    <tr><td><b>5</b></td><td>PUSHOP Slingbag Corduroy ASTER</td><td>Slingbag</td><td>Rp182,08 JT</td><td>5.700</td><td class="neg">-52,2%</td><td>~Rp32 RB</td><td>5%</td><td class="pos">38,5%</td></tr>
+    <tr><td><b>6</b></td><td>BOSTANTEN Dompet Kulit PU</td><td>Dompet</td><td>Rp155,14 JT</td><td>1.930</td><td class="neg">-17,0%</td><td>~Rp80 RB</td><td>10%</td><td class="pos">27,2%</td></tr>
+    <tr><td><b>7</b></td><td>BOSTANTEN Dompet Kulit PU (Varian)</td><td>Dompet</td><td>Rp156,99 JT</td><td>1.811</td><td class="neg">-20,6%</td><td>~Rp87 RB</td><td>10%</td><td class="pos">39,3%</td></tr>
+    <tr><td><b>8</b></td><td>Sepatu Running Sneakers (Sale)</td><td>Sneakers</td><td>Rp131,69 JT</td><td>751</td><td class="neg">-29,0%</td><td>~Rp175 RB</td><td>8%</td><td class="pos">31,3%</td></tr>
+    <tr><td><b>9</b></td><td>RAINGEL FORT Sneakers Lokal</td><td>Sneakers Lokal</td><td>Rp175,73 JT</td><td>696</td><td class="neg">-23,0%</td><td>~Rp252 RB</td><td>9%</td><td class="pos">33,3%</td></tr>
+  </tbody></table></div>
+
+  <div class="note cy"><b>🧮 Cara baca "Konsentrasi":</b> = gabungan share GMV dari <b>top-3 kreator terbesar</b> (30 hari). Makin kecil = makin nyebar = panggung makin lebar buat lo. Semua di list ini sudah &lt;40%. Hefand (25,8%) & BOSTANTEN (27,2%) paling "demokratis".</div>
+
+  <div class="note"><b>🔎 Temuan penting buat strategi:</b><br>
+  • Di kategori pria, <b>ransel/backpack sekolah ternyata BUKAN top seller</b> — yang dominan justru sepatu sekolah, sneakers, tas selempang & dompet. Ransel sekolah kemungkinan ada di kategori unisex/anak (di luar scope "pria"). Kalau lo mau, gue bisa riset kategori unisex/Fashion Anak buat ransel.<br>
+  • <b>Adidas Samba</b> muncul di data (konsentrasi rendah, peminat mahasiswa tinggi) TAPI gue keluarin dari list: harga Rp2–8,5 JT, volume kecil (30–105 pcs), growth turun, komisi cuma 2–6%. Kurang cocok buat volume affiliate — taro di "wishlist aspirational" aja.</div>
+
+  <div class="note"><b>⚠️ Catatan eksekusi:</b> Prioritas produksi konten = <b>#1 ERAZIO</b> (sepatu sekolah, growth +21,5%) & <b>#3 Hefand</b> (komisi 15%, konsentrasi terendah). Karena tahun ajaran baru baru mulai ~pertengahan Juli, <b>siapin konten dari sekarang</b> biar pas demand naik lo udah punya stok video. Produk growth-nya minus sekarang wajar — musim belum puncak.</div>
+
+  <footer>Riset Produk · Spesial Back-to-School<br>Data Kalodata — Trending 18–24 Juni 2026 (7 hari) · Konsentrasi 26 Mei–24 Juni 2026 (30 hari)<br>Region: TikTok Shop Indonesia · Kategori: Sepatu Pria + Tas Pria</footer>
+
+  </div></body></html>
